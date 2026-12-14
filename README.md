@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0409-longest-palindrome) |
 | [0560-subarray-sum-equals-k](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0771-jewels-and-stones) |
+| [1027-longest-arithmetic-subsequence](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/1027-longest-arithmetic-subsequence) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0560-subarray-sum-equals-k) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [1027-longest-arithmetic-subsequence](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/1027-longest-arithmetic-subsequence) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2942-find-words-containing-character](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/2942-find-words-containing-character) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0392-is-subsequence) |
 | [0486-predict-the-winner](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0486-predict-the-winner) |
+| [1027-longest-arithmetic-subsequence](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/1027-longest-arithmetic-subsequence) |
 ## Recursion
 |  |
 | ------- |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/0540-single-element-in-a-sorted-array) |
+| [1027-longest-arithmetic-subsequence](https://github.com/ishant54mkntjk/DSA-0-100/tree/master/1027-longest-arithmetic-subsequence) |
 ## Database
 |  |
 | ------- |
